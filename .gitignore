@@ -1,0 +1,11 @@
+# Ignore large data files
+data/
+*.parquet
+*.pq
+*.csv
+__pycache__/
+.venv/
+env/
+.vscode/
+.ipynb_checkpoints/
+results/

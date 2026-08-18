@@ -1,0 +1,26 @@
+# Robust backtest configuration
+# Edit parameters for your run
+universe:
+  type: top_by_marketcap
+  n: 300
+  min_market_cap: 0
+period:
+  start: 2025-01-01
+  end: 2026-07-31
+factors:
+  lookback_days: 20
+  top_n: 50
+execution:
+  rebalance_time: '09:30'
+  execution_window_minutes: 60
+  allow_short: false
+costs:
+  fee: 0.0003
+  stamp_tax: 0.001
+  slippage_per_trade: 0.0005
+data:
+  daily_path: 'data/daily.parquet'
+  minute_path: 'data/minute/'
+  minute_window_mode: 'by_rebalance_day' # options: full_day, by_rebalance_day
+output:
+  results_dir: 'results'
